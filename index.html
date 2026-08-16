@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Autonomous agents and 3D simulation research">
+  <title>Autonomous Agents Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo" id="site-logo"></div>
+    <div class="nav-links" id="nav-links"></div>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <main id="site-content"></main>
+  <div id="research-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal">
+      <h3 id="modal-title"></h3>
+      <p id="modal-message"></p>
+      <button id="close-modal" type="button"></button>
+    </div>
+  </div>
+  <footer id="site-footer"></footer>
+  <script>
+    window.RESEARCH_CONTENT_URL = "content.json";
+    window.RESEARCH_STATIC_URL = "./";
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

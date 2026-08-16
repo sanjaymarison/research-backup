@@ -1,0 +1,81 @@
+{
+  "site": {
+    "title": "Autonomous Agents Research",
+    "description": "Research into autonomous agents, embodied intelligence, and simulation-driven learning systems.",
+    "brand": "Sanjay Marison",
+    "brandAccent": ".Research"
+  },
+  "navigation": [
+    {"label": "Research", "section": "research"},
+    {"label": "About", "section": "about"},
+    {"label": "Contact", "section": "contact"}
+  ],
+  "hero": {
+    "heading": "Autonomous Agents & 3D Simulation Research",
+    "introduction": "Exploring embodied intelligence through Unreal Engine simulation, real-time perception pipelines, and vision-based learning systems.",
+    "background": "images/bg.png"
+  },
+  "research": {
+    "heading": "Ongoing Research",
+    "items": [
+      {
+        "title": "Autonomous robot navigation and Agentic AI interaction in 3D space",
+        "meta": "Research Assistant · CSE · Prof. Yu Kong · Feb 2025 – Present",
+        "description": "Designed and developed a high-fidelity Unreal Engine simulation environment for autonomous agent training and evaluation. Created a 3D space where multiple AI agents interact and navigate.",
+        "highlights": [
+          "Python ↔ Unreal Engine communication layer",
+          "Collision-aware self-exploration without pre-training",
+          "AlexNet-based perception model (~82% accuracy)",
+          "Research paper will be published in March 2026"
+        ],
+        "tags": ["Unreal Engine", "Python", "Embodied AI", "Blender", "Agentic AI"],
+        "media": [
+          {"type": "video", "src": "images/rover.mp4", "mimeType": "video/mp4", "autoplay": true},
+          {"type": "image", "src": "images/placeholder.png", "alt": "Unreal Engine autonomous navigation scene"}
+        ]
+      },
+      {
+        "title": "Scene Flow for 3D characters",
+        "meta": "Research Assistant · CSE · Prof. Yu Kong · Jun 2025 – Present",
+        "description": "",
+        "highlights": [
+          "Scene-flow pipeline streaming vision and skeleton data",
+          "Capturing character LOD data and streaming it to Python",
+          "Creating a pipeline to modify characters in Unreal Engine using a Python link",
+          "Currently integrating the MetaHuman plugin to modify characters"
+        ],
+        "tags": ["Unreal Engine", "Python"],
+        "media": [
+          {"type": "image", "src": "images/unreal_scene.png", "alt": "Unreal Engine scene-flow research visual"}
+        ]
+      }
+    ]
+  },
+  "about": {
+    "heading": "About",
+    "image": {"src": "images/profile.png", "alt": "Sanjay Marison"},
+    "paragraphs": [
+      "I am a researcher focused on autonomous agents, embodied intelligence, and simulation-driven learning systems. My work explores how agents perceive, reason, and act in complex 3D environments.",
+      "Interests include embodied AI, multi-modal perception, Unreal Engine simulation, and scalable experimentation pipelines."
+    ]
+  },
+  "contact": {
+    "heading": "Contact",
+    "emailLabel": "Email",
+    "email": "senthil9@msu.edu",
+    "links": [
+      {"label": "GitHub", "url": "https://github.com/sanjaymarison"},
+      {"label": "LinkedIn", "url": "https://www.linkedin.com/in/sanjaymarison/"}
+    ]
+  },
+  "modal": {
+    "title": "Coming Soon",
+    "message": "Research papers will be published in March 2026.",
+    "closeLabel": "Close"
+  },
+  "footer": {
+    "year": "2025",
+    "label": "Sanjay Marison",
+    "url": "https://sanjay.marison.co.uk"
+  }
+}
